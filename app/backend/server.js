@@ -30,6 +30,12 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  // health-check endpoint
+  if (req.method === 'GET' && (req.url === '/health' || req.url === '/health-check')) {
+    sendJson(res, 200, { status: 'ok' });
+    return;
+  }
+
   // rota não encontrada
   sendJson(res, 404, { error: 'Not found' });
 });
