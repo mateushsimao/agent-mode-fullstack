@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Produto 1", "price": 10.0 },
+  { "id": 2, "name": "Produto 2", "price": 12.5 },
+  { "id": 3, "name": "Produto 3", "price": 7.99 },
+  { "id": 4, "name": "Produto 4", "price": 15.0 },
+  { "id": 5, "name": "Produto 5", "price": 3.5 },
+  { "id": 6, "name": "Produto 6", "price": 22.0 },
+  { "id": 7, "name": "Produto 7", "price": 5.75 },
+  { "id": 8, "name": "Produto 8", "price": 9.9 },
+  { "id": 9, "name": "Produto 9", "price": 14.25 },
+  { "id": 10, "name": "Produto 10", "price": 19.99 }
+]
