@@ -18,3 +18,11 @@ node app/backend/server.js
 Endpoint:
 
 - `GET /products` — retorna um array JSON com 10 produtos (cada produto tem `id`, `name` e `price`).
+
+- `GET /health` or `GET /health-check` — endpoint de health-check. Retorna HTTP 200 com JSON:
+
+```json
+{ "status": "ok" }
+```
+
+Uso: probes de readiness/liveness e monitoramento rápido do serviço.
