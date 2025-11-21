@@ -26,3 +26,27 @@ Endpoint:
 ```
 
 Uso: probes de readiness/liveness e monitoramento rápido do serviço.
+
+Como testar localmente:
+
+1. Inicie o servidor (padrão porta `3000`):
+
+```bash
+# via npm
+npm start --prefix app/backend
+
+# ou diretamente
+node app/backend/server.js
+```
+
+2. Execute o script de teste incluído (ou use curl diretamente):
+
+```bash
+# teste com script (por padrão usa porta 3000)
+./app/backend/test_health.sh
+
+# ou com curl
+curl -i http://localhost:3000/health
+```
+
+O script `test_health.sh` retorna código 0 em sucesso e imprime o corpo da resposta.
